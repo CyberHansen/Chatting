@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Room</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="chat.js" defer></script>
+</head>
+<body>
+    <div id="chatScreen" class="chat-container">
+        <div class="chat-header">
+            <span>💬 Chat Room</span>
+            <button class="logout-btn" id="chatLogoutBtn">Sign Out</button>
+        </div>
+        <div id="status" class="status">Connecting...</div>
+        <div class="messages-container" id="messagesContainer">
+            <div class="empty-state">No messages yet. Be the first to say hello! 👋</div>
+        </div>
+        <div class="input-container">
+            <div class="input-row">
+                <input type="text" id="messageInput" placeholder="Type your message..." maxlength="500">
+                <button id="sendButton">Send</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
